@@ -14,6 +14,7 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
    - [ ] Event stop watching
    - [ ] Event get
 - [ ] Elm Helpers
+    - [x] Timeout task and errors (currently only for contract creation)
     - [ ] fromWei, toWei
     - [ ] Web3.init - (Check for MetaMask, Define RPC endpoint, grab coinbase address)
 - [ ] Web3 Core
