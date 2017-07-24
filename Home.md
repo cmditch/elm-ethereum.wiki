@@ -2,7 +2,6 @@
 
 <img src="https://cdn.rawgit.com/cmditch/elm-web3/master/elm-web3-logo.svg" width="120"> 
 
-***
 ## Description
 DApps are developed with a lot of javascript. We're trying to change that. Feed the tree some ethers.
 
