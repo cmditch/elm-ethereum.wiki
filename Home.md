@@ -80,12 +80,13 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
     * [ ] sendRawTransaction(object)
     * [ ] sign(object)
     * [ ] call(object)
-    * [ ] estimateGas(object)
+    * [x] estimateGas(object)
     * [ ] filter(array (, options) )
         - [watch(callback)]
         - [stopWatching(callback)]
         - [get()]
     * [x] contract(abiArray)
+         * [x] contract.getData(arg1..., {data})
     * [x] contract.myMethod()
     * [ ] contract.myEvent()
     * [ ] contract.allEvents()
