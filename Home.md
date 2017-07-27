@@ -29,13 +29,13 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
 
 ## Web3.js API Coverage
 * [ ] [web3]
-  * [ ] version
-     * [ ] api
-     * [ ] node/getNode
-     * [ ] network/getNetwork
-     * [ ] ethereum/getEthereum
-     * [ ] whisper/getWhisper
-  * [ ] isConnected()
+  * [x] version
+     * [x] api
+     * [x] node/getNode
+     * [x] network/getNetwork
+     * [x] ethereum/getEthereum
+     * [ ] ~~whisper/getWhisper~~
+  * [x] isConnected()
   * [ ] setProvider(provider)
   * [ ] currentProvider
   * [ ] reset()
