@@ -65,7 +65,7 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
     * [x] blockNumber/getBlockNumber
     * [ ] ~~register(hexString)~~
     * [ ] ~~unRegister(hexString)~~
-    * [~] getBalance(address)
+    * [x] getBalance(address)
     * [x] getStorageAt(address, position)
     * [x] getCode(address)
     * [x] getBlock(hash/number)
