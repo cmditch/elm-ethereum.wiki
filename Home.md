@@ -17,9 +17,7 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
     - [x] Timeout task and errors (currently only for contract creation)
     - [ ] fromWei, toWei
     - [ ] Web3.init - (Check for MetaMask, Define RPC endpoint, grab coinbase address)
-- [ ] Web3 Core
-   - [ ] sha3
-   - [ ] toHex, fromAscii, etc.
+- [x] Web3 Core
 - [ ] Demo Page
 - [ ] 0.1 Beta Release Announcement
 - [ ] Testing
@@ -56,7 +54,7 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
     * [ ] ~~defaultAccount~~
     * [ ] ~~defaultBlock~~
     * [x] syncing/getSyncing
-    * [ ] isSyncing
+    * [ ] **isSyncing**
     * [x] coinbase/getCoinbase
     * [x] hashrate/getHashrate
     * [x] gasPrice/getGasPrice
@@ -69,17 +67,17 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
     * [x] getStorageAt(address, position)
     * [x] getCode(address)
     * [x] getBlock(hash/number)
-    * [ ] getBlockTransactionCount(hash/number)
-    * [ ] getUncle(hash/number)
-    * [ ] getBlockUncleCount(hash/number)
-    * [ ] getTransaction(hash)
-    * [ ] getTransactionFromBlock(hashOrNumber, indexNumber)
-    * [ ] getTransactionReceipt(hash)
-    * [ ] getTransactionCount(address)
-    * [ ] sendTransaction(object)
-    * [ ] sendRawTransaction(object)
-    * [ ] sign(object)
-    * [ ] call(object)
+    * [x] getBlockTransactionCount(hash/number)
+    * [x] getUncle(hash/number)
+    * [x] getBlockUncleCount(hash/number)
+    * [x] getTransaction(hash)
+    * [x] getTransactionFromBlock(hashOrNumber, indexNumber)
+    * [x] getTransactionReceipt(hash)
+    * [x] getTransactionCount(address)
+    * [x] sendTransaction(object)
+    * [x] sendRawTransaction(object)
+    * [x] sign(object)
+    * [x] call(object)
     * [x] estimateGas(object)
     * [ ] filter(array (, options) )
         - [watch(callback)]
