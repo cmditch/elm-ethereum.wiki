@@ -36,38 +36,38 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
      * [x] ethereum/getEthereum
      * [ ] ~~whisper/getWhisper~~
   * [x] isConnected()
-  * [ ] setProvider(provider)
-  * [ ] currentProvider
-  * [ ] reset()
-  * [ ] sha3(string, options)
-  * [ ] toHex(stringOrNumber)
-  * [ ] toAscii(hexString)
-  * [ ] fromAscii(textString, [padding])
-  * [ ] toDecimal(hexString)
-  * [ ] fromDecimal(number)
+  * [ ] ~~setProvider(provider)~~
+  * [ ] ~~currentProvider~~
+  * [x] reset()
+  * [x] sha3(string, options)
+  * [x] toHex(stringOrNumber)
+  * [x] toAscii(hexString)
+  * [x] fromAscii(textString, [padding])
+  * [x] toDecimal(hexString)
+  * [x] fromDecimal(number)
   * [ ] fromWei(numberStringOrBigNumber, unit)
   * [ ] toWei(numberStringOrBigNumber, unit)
-  * [x] toBigNumber(numberOrHexString)
-  * [ ] isAddress(hexString)
-  * [ ] net
-    * [ ] listening/getListening
-    * [ ] peerCount/getPeerCount
+  * [x] toBigNumber(numberOrHexString) _Using BigInt in Elm_
+  * [x] isAddress(hexString)
+  * [x] net
+    * [x] listening/getListening
+    * [x] peerCount/getPeerCount
   * [ ] eth
     * [ ] ~~defaultAccount~~
     * [ ] ~~defaultBlock~~
-    * [ ] syncing/getSyncing
+    * [x] syncing/getSyncing
     * [ ] isSyncing
-    * [ ] coinbase/getCoinbase
-    * [ ] hashrate/getHashrate
-    * [ ] gasPrice/getGasPrice
-    * [ ] accounts/getAccounts
-    * [ ] mining/getMining
+    * [x] coinbase/getCoinbase
+    * [x] hashrate/getHashrate
+    * [x] gasPrice/getGasPrice
+    * [x] accounts/getAccounts
+    * [x] mining/getMining
     * [x] blockNumber/getBlockNumber
-    * [ ] register(hexString)
-    * [ ] unRegister(hexString)
-    * [ ] getBalance(address)
-    * [ ] getStorageAt(address, position)
-    * [ ] getCode(address)
+    * [ ] ~~register(hexString)~~
+    * [ ] ~~unRegister(hexString)~~
+    * [~] getBalance(address)
+    * [x] getStorageAt(address, position)
+    * [x] getCode(address)
     * [x] getBlock(hash/number)
     * [ ] getBlockTransactionCount(hash/number)
     * [ ] getUncle(hash/number)
