@@ -10,9 +10,9 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
    - [x] Contract creation
    - [x] Contract calls - constants / non-mutating
    - [x] Contract calls - sendTransaction / mutating
-   - [ ] Event watching
-   - [ ] Event stop watching
-   - [ ] Event get
+   - [x] Event watching
+   - [x] Event stop watching
+   - [x] Event get
 - [ ] Elm Helpers
     - [x] Timeout task and errors (currently only for contract creation)
     - [ ] fromWei, toWei
@@ -34,8 +34,8 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
      * [x] ethereum/getEthereum
      * [ ] ~~whisper/getWhisper~~
   * [x] isConnected()
-  * [ ] ~~setProvider(provider)~~
-  * [ ] ~~currentProvider~~
+  * [ ] setProvider(provider)
+  * [ ] currentProvider
   * [x] reset()
   * [x] sha3(string, options)
   * [x] toHex(stringOrNumber)
@@ -51,8 +51,8 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
     * [x] listening/getListening
     * [x] peerCount/getPeerCount
   * [ ] eth
-    * [ ] ~~defaultAccount~~
-    * [ ] ~~defaultBlock~~
+    * [ ] defaultAccount
+    * [ ] defaultBlock
     * [x] syncing/getSyncing
     * [ ] **isSyncing**
     * [x] coinbase/getCoinbase
@@ -80,13 +80,13 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
     * [x] call(object)
     * [x] estimateGas(object)
     * [ ] filter(array (, options) )
-        - [watch(callback)]
-        - [stopWatching(callback)]
-        - [get()]
+        - [ ] [watch(callback)]
+        - [ ] [stopWatching(callback)]
+        - [ ] [get()]
     * [x] contract(abiArray)
          * [x] contract.getData(arg1..., {data})
     * [x] contract.myMethod()
-    * [ ] contract.myEvent()
+    * [x] contract.myEvent()
     * [ ] contract.allEvents()
     * [ ] ~~getCompilers()~~
     * [ ] ~~compile.lll(string)~~
