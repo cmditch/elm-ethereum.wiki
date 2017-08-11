@@ -52,7 +52,7 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
     * [x] peerCount/getPeerCount
   * [ ] eth
     * [ ] defaultAccount
-    * [ ] defaultBlock
+    * [ ] ~~defaultBlock~~ 
     * [x] syncing/getSyncing
     * [ ] **isSyncing**
     * [x] coinbase/getCoinbase
