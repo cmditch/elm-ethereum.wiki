@@ -34,8 +34,8 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
      * [x] ethereum/getEthereum
      * [ ] ~~whisper/getWhisper~~
   * [x] isConnected()
-  * [ ] setProvider(provider)
-  * [ ] currentProvider
+  * [ ] **setProvider(provider)**
+  * [ ] **currentProvider**
   * [x] reset()
   * [x] sha3(string, options)
   * [x] toHex(stringOrNumber)
@@ -43,7 +43,7 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
   * [x] fromAscii(textString, [padding])
   * [x] toDecimal(hexString)
   * [x] fromDecimal(number)
-  * [ ] fromWei : EthUnit ➞ BigInt ➞ BigInt
+  * [ ] **fromWei : EthUnit ➞ BigInt ➞ BigInt**
   * [ ] **toWei : EthUnit ➞ BigInt ➞ BigInt**
   * [x] toBigNumber(numberOrHexString) _Using BigInt in Elm_
   * [x] isAddress(hexString)
@@ -125,3 +125,5 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
       * [ ] watch(callback)
       * [ ] stopWatching(callback)
       * [ ] get(callback)
+
+#### If any unsupported functions are desired, please feel free to open an issue or create PR. Thanks
