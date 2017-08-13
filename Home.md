@@ -43,8 +43,8 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
   * [x] fromAscii(textString, [padding])
   * [x] toDecimal(hexString)
   * [x] fromDecimal(number)
-  * [ ] fromWei(numberStringOrBigNumber, unit)
-  * [ ] toWei(numberStringOrBigNumber, unit)
+  * [ ] fromWei : EthUnit ➞ BigInt ➞ BigInt
+  * [ ] **toWei : EthUnit ➞ BigInt ➞ BigInt**
   * [x] toBigNumber(numberOrHexString) _Using BigInt in Elm_
   * [x] isAddress(hexString)
   * [x] net
@@ -80,10 +80,12 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
     * [x] sign(object)
     * [x] call(object)
     * [x] estimateGas(object)
-    * [ ] filter(array (, options) )
-        - [ ] watch(callback)
-        - [ ] stopWatching(callback)
-        - [ ] get()
+    * [x] filter(array (, options) )
+        - [x] watch(callback)
+            - Only: 'latest' & 'pending' options supported for mined blocks and incoming tx's until it becomes clear that full functionality is desired by elm-web3 users.
+        - [x] stopWatching(callback)
+        - [ ] ~~get()~~
+            - Not supported. See note above.
     * [x] contract(abiArray)
          * [x] contract.getData(arg1..., {data})
     * [x] contract.myMethod()
