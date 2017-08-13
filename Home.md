@@ -81,9 +81,9 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
     * [x] call(object)
     * [x] estimateGas(object)
     * [ ] filter(array (, options) )
-        - [ ] [watch(callback)]
-        - [ ] [stopWatching(callback)]
-        - [ ] [get()]
+        - [ ] watch(callback)
+        - [ ] stopWatching(callback)
+        - [ ] get()
     * [x] contract(abiArray)
          * [x] contract.getData(arg1..., {data})
     * [x] contract.myMethod()
