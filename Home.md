@@ -88,7 +88,8 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
          * [x] contract.getData(arg1..., {data})
     * [x] contract.myMethod()
     * [x] contract.myEvent()
-    * [ ] contract.allEvents()
+    * [ ] ~~contract.allEvents()~~
+        - Watching for all events means event.args could arrive in any number of shapes. Might be possible with tricky decoding. I.e., `Json.Decode.oneOf`?
     * [ ] ~~getCompilers()~~
     * [ ] ~~compile.lll(string)~~
     * [ ] ~~compile.solidity(string)~~
