@@ -51,7 +51,7 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
     * [x] listening/getListening
     * [x] peerCount/getPeerCount
   * [ ] eth
-    * [ ] defaultAccount
+    * [x] defaultAccount (MetaMask overrides this, but it is needed when not using MetaMask as `from` parameter on sendTransaction will use this default. Will be integrated into `Web3.init`
     * [ ] ~~defaultBlock~~ 
     * [x] syncing/getSyncing
     * [ ] **isSyncing**
