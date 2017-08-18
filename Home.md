@@ -37,6 +37,7 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
   * [ ] **setProvider(provider)**
        - Need to scan [this](https://github.com/ethereum/interfaces/issues/16) before we mess with provider functions.
   * [ ] **currentProvider**
+       - Need to scan [this](https://github.com/ethereum/interfaces/issues/16) before we mess with provider functions.
   * [x] reset()
   * [x] sha3(string, options)
   * [x] toHex(stringOrNumber)
