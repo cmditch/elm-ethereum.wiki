@@ -32,6 +32,7 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
      * [x] node/getNode
      * [x] network/getNetwork
      * [x] ethereum/getEthereum
+         - Inconsistent return value of hex string or int string.
      * [ ] ~~whisper/getWhisper~~
   * [x] isConnected()
   * [ ] **setProvider(provider)**
