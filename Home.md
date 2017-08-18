@@ -28,27 +28,29 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
 ## Web3.js API Coverage
 * [ ] [web3]
   * [x] version
-     * [x] api
-     * [x] node/getNode
-     * [x] network/getNetwork
-     * [x] ethereum/getEthereum
+     * [x] api -> String
+     * [x] node/getNode -> String
+     * [x] network/getNetwork -> String
+     * [x] ethereum/getEthereum -> String or Hex?
      * [ ] ~~whisper/getWhisper~~
-  * [x] isConnected()
+  * [x] isConnected() -> Bool
   * [ ] **setProvider(provider)**
        - Need to scan [this](https://github.com/ethereum/interfaces/issues/16) before we mess with provider functions.
   * [ ] **currentProvider**
        - Need to scan [this](https://github.com/ethereum/interfaces/issues/16) before we mess with provider functions.
-  * [x] reset()
-  * [x] sha3(string, options)
-  * [x] toHex(stringOrNumber)
-  * [x] toAscii(hexString)
-  * [x] fromAscii(textString, [padding])
-  * [x] toDecimal(hexString)
-  * [x] fromDecimal(number)
+  * [x] reset() -> ()
+  * [x] sha3(string, options) -> Keccak256
+  * [x] toHex(stringOrNumber) -> Hex
+  * [x] toAscii(hexString) -> Hex
+  * [x] fromAscii(textString, [padding]) -> String
+  * [x] toDecimal(hexString) -> BigInt
+  * [x] fromDecimal(number) -> Hex
   * [ ] **fromWei : EthUnit ➞ BigInt ➞ BigInt**
   * [ ] **toWei : EthUnit ➞ BigInt ➞ BigInt**
   * [x] toBigNumber(numberOrHexString) _Using BigInt in Elm_
-  * [x] isAddress(hexString)
+  * [x] isAddress(hexString) -> Bool
+  * [x] isChecksumAddress(hexString) -> Bool
+  * [x] toChecksumAddress(hexString) -> Bool
   * [x] net
     * [x] listening/getListening
     * [x] peerCount/getPeerCount
