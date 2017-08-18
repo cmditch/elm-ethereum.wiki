@@ -28,29 +28,29 @@ DApps are developed with a lot of javascript. We're trying to change that. Feed 
 ## Web3.js API Coverage
 * [ ] [web3]
   * [x] version
-     * [x] api -> String
-     * [x] node/getNode -> String
-     * [x] network/getNetwork -> String
-     * [x] ethereum/getEthereum -> String or Hex?
+     * [x] api : String
+     * [x] node/getNode : String
+     * [x] network/getNetwork : String
+     * [x] ethereum/getEthereum : String or Hex?
      * [ ] ~~whisper/getWhisper~~
-  * [x] isConnected() -> Bool
+  * [x] isConnected() : Bool
   * [ ] **setProvider(provider)**
        - Need to scan [this](https://github.com/ethereum/interfaces/issues/16) before we mess with provider functions.
   * [ ] **currentProvider**
        - Need to scan [this](https://github.com/ethereum/interfaces/issues/16) before we mess with provider functions.
-  * [x] reset() -> ()
-  * [x] sha3(string, options) -> Keccak256
-  * [x] toHex(stringOrNumber) -> Hex
-  * [x] toAscii(hexString) -> Hex
-  * [x] fromAscii(textString, [padding]) -> String
-  * [x] toDecimal(hexString) -> BigInt
-  * [x] fromDecimal(number) -> Hex
+  * [x] reset() : ()
+  * [x] sha3(string, options) : String ➞ Keccak256
+  * [x] toHex(stringOrNumber) : String ➞ Hex
+  * [x] toAscii(hexString) : String ➞ Hex
+  * [x] fromAscii(textString, [padding]) Hex : ➞ String
+  * [x] toDecimal(hexString) : Hex ➞ Int
+  * [x] fromDecimal(number) : Int ➞ Hex
   * [ ] **fromWei : EthUnit ➞ BigInt ➞ BigInt**
   * [ ] **toWei : EthUnit ➞ BigInt ➞ BigInt**
   * [x] toBigNumber(numberOrHexString) _Using BigInt in Elm_
-  * [x] isAddress(hexString) -> Bool
-  * [x] isChecksumAddress(hexString) -> Bool
-  * [x] toChecksumAddress(hexString) -> Bool
+  * [x] isAddress(hexString) Address ➞ Bool
+  * [x] isChecksumAddress(hexString) Address ➞ Bool
+  * [x] toChecksumAddress(hexString) Address ➞ Address
   * [x] net
     * [x] listening/getListening
     * [x] peerCount/getPeerCount
