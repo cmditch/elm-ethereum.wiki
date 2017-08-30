@@ -3,8 +3,7 @@ API Reference
 
 - [ ] web3
     - [ ] version
-    - [ ] modules
-    - [ ] utils
+    - [ ] ~~modules~~
     - [ ] ~~setProvider~~
     - [ ] ~~providers~~
     - [ ] ~~givenProvider~~
