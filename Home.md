@@ -5,12 +5,16 @@ API Reference
     - [ ] version
     - [ ] modules
     - [ ] utils
-    - [ ] setProvider
-    - [ ] providers
-    - [ ] givenProvider
-    - [ ] currentProvider
-    - [ ] BatchRequest
-    - [ ] extend
+    - [ ] ~~setProvider~~
+    - [ ] ~~providers~~
+    - [ ] ~~givenProvider~~
+    - [ ] ~~currentProvider~~
+        - All Provider related functions will have to handled in JS land for now. Most of it seems like initialization features, and not something you'd dynamically change throughout a users interaction. If a case can be made otherwise, let me know - perhaps an Effect Module can be written to handle the above.
+    - [ ] ~~BatchRequest~~
+        - Batch can be replicated in Elm using `Task.andThen` or `Task.sequence`
+    - [ ] ~~extend~~
+        - extend should be handled in JS land with ports, or by forking this library and adding your own custom `Web3` functions to interact with your extension. Let me know if you disagree, I'm curious to hear other's thoughts.
+
 - [ ] web3.eth
     - [ ] subscribe
     - [ ] Contract
@@ -19,14 +23,16 @@ API Reference
     - [ ] accounts
     - [ ] abi
     - [ ] net
-    - [ ] setProvider
-    - [ ] providers
-    - [ ] givenProvider
-    - [ ] currentProvider
-    - [ ] BatchRequest
-    - [ ] extend
+    - [ ] ~~setProvider~~
+    - [ ] ~~providers~~
+    - [ ] ~~givenProvider~~
+    - [ ] ~~currentProvider~~
+    - [ ] ~~BatchRequest~~
+    - [ ] ~~extend~~
     - [ ] defaultAccount
+        - Pure or Impure?  { TxParams : from = Address } (instead of Maybe Address) or use setOrGet with potential for errors, and recommend user Web3.init the `coinbase` as default.
     - [ ] defaultBlock
+        - Pure or Impure?  Pure, define block if needed. `latest` is the default.
     - [ ] getProtocolVersion
     - [ ] isSyncing
     - [ ] getCoinbase
@@ -51,13 +57,9 @@ API Reference
     - [ ] signTransaction
     - [ ] call
     - [ ] estimateGas
-    - [ ] getPastLogs
-    - [ ] getCompilers
-    - [ ] compile.solidity
-    - [ ] compile.lll
-    - [ ] compile.serpent
-    - [ ] getWork
-    - [ ] submitWork
+    - [ ] ~~getWork~~
+    - [ ] ~~submitWork~~
+        - Anyone need these? Are they still supported?
 - [ ] web3.eth.subscribe
     - [ ] subscribe
     - [ ] clearSubscriptions
@@ -100,12 +102,12 @@ API Reference
     - [ ] wallet.save
     - [ ] wallet.load
 - [ ] web3.eth.personal
-    - [ ] setProvider
-    - [ ] providers
-    - [ ] givenProvider
-    - [ ] currentProvider
-    - [ ] BatchRequest
-    - [ ] extend
+    - [ ] ~~setProvider~~
+    - [ ] ~~providers~~
+    - [ ] ~~givenProvider~~
+    - [ ] ~~currentProvider~~
+    - [ ] ~~BatchRequest~~
+    - [ ] ~~extend~~
     - [ ] newAccount
     - [ ] sign
 - [ ] web3.eth.Iban
@@ -132,6 +134,10 @@ API Reference
     - [ ] decodeParameter
     - [ ] decodeParameters
     - [ ] decodeLog
+- [ ] web3.eth.net
+    - [ ] getId
+    - [ ] isListening
+    - [ ] getPeerCount
 - [ ] web3.*.net
     - [ ] getId
     - [ ] isListening
