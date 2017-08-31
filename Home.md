@@ -183,9 +183,9 @@ API Reference
     - [ ] getFilterMessages
 - [ ] web3.utils
     - [ ] randomHex
-    - [ ] BN
-    - [ ] isBN
-    - [ ] isBigNumber
+    - [ ] ~~BN~~
+    - [ ] ~~isBN~~
+    - [ ] ~~isBigNumber~~
     - [ ] sha3
     - [ ] soliditySha3
     - [ ] isHex
@@ -193,7 +193,8 @@ API Reference
     - [ ] toChecksumAddress
     - [ ] checkAddressChecksum
     - [ ] toHex
-    - [ ] toBN
+    - [ ] ~~toBN~~
+        - Use `BigInt.fromString` or `BigInt.fromInt`. All Wei-ish return types are BigInted when decoded anyways. 
     - [ ] hexToNumberString
     - [ ] hexToNumber
     - [ ] numberToHex
