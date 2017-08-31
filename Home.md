@@ -182,30 +182,28 @@ API Reference
     - [ ] deleteMessageFilter
     - [ ] getFilterMessages
 - [ ] web3.utils
-    - [ ] randomHex
-    - [ ] ~~BN~~
-    - [ ] ~~isBN~~
-    - [ ] ~~isBigNumber~~
-    - [ ] sha3
+    - [x] randomHex
+    - [x] sha3
     - [ ] soliditySha3
-    - [ ] isHex
-    - [ ] isAddress
-    - [ ] toChecksumAddress
-    - [ ] checkAddressChecksum
-    - [ ] toHex
-    - [ ] ~~toBN~~
-        - Use `BigInt.fromString` or `BigInt.fromInt`. All Wei-ish return types are BigInted when decoded anyways. 
-    - [ ] hexToNumberString
-    - [ ] hexToNumber
-    - [ ] numberToHex
-    - [ ] hexToUtf8
-    - [ ] hexToAscii
-    - [ ] utf8ToHex
-    - [ ] asciiToHex
-    - [ ] hexToBytes
-    - [ ] bytesToHex
-    - [ ] toWei
-    - [ ] fromWei
-    - [ ] unitMap
-    - [ ] leftPad
-    - [ ] rightPad
+    - [x] isHex
+    - [x] isAddress
+    - [x] toChecksumAddress
+    - [x] checkAddressChecksum
+    - [x] toHex
+    - [x] hexToNumberString
+    - [x] hexToNumber
+    - [x] numberToHex
+    - [x] hexToUtf8
+    - [x] utf8ToHex
+    - [x] hexToAscii
+    - [x] asciiToHex
+    - [x] bytesToHex
+    - [x] hexToBytes
+    - [x] toWei
+    - [x] fromWei
+    - [x] bigIntToWei
+    - [x] leftPadHex
+    - [x] leftPadHexCustom
+    - [x] rightPadHex
+    - [x] rightPadHexCustom
+        - leftPad & rightPad for strings can use Elm's core String functions e.g., `String.padRight`
