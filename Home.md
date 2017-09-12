@@ -1,8 +1,8 @@
 ## Web3 1.0 Roadmap
 API Reference
 
-- [ ] web3
-    - [ ] version
+- [x] web3
+    - [x] version
     - [ ] ~~modules~~
     - [ ] ~~setProvider~~
     - [ ] ~~providers~~
@@ -28,34 +28,34 @@ API Reference
     - [ ] ~~currentProvider~~
     - [ ] ~~BatchRequest~~
     - [ ] ~~extend~~
-    - [ ] defaultAccount
+    - [ ] ~~defaultAccount~~
         - Pure or Impure?  { TxParams : from = Address } (instead of Maybe Address) or use setOrGet with potential for errors, and recommend user Web3.init the `coinbase` as default.
-    - [ ] defaultBlock
+    - [ ] ~~defaultBlock~~
         - Pure or Impure?  Pure, define block if needed. `latest` is the default.
     - [ ] getProtocolVersion
-    - [ ] isSyncing
-    - [ ] getCoinbase
-    - [ ] isMining
-    - [ ] getHashrate
-    - [ ] getGasPrice
-    - [ ] getAccounts
-    - [ ] getBlockNumber
-    - [ ] getBalance
-    - [ ] getStorageAt
-    - [ ] getCode
-    - [ ] getBlock
-    - [ ] getBlockTransactionCount
-    - [ ] getUncle
-    - [ ] getTransaction
-    - [ ] getTransactionFromBlock
-    - [ ] getTransactionReceipt
-    - [ ] getTransactionCount
-    - [ ] sendTransaction
-    - [ ] sendSignedTransaction
-    - [ ] sign
-    - [ ] signTransaction
-    - [ ] call
-    - [ ] estimateGas
+    - [x] isSyncing
+    - [x] getCoinbase
+    - [x] isMining
+    - [x] getHashrate
+    - [x] getGasPrice
+    - [x] getAccounts
+    - [x] getBlockNumber
+    - [x] getBalance
+    - [x] getStorageAt
+    - [x] getCode
+    - [x] getBlock
+    - [x] getBlockTransactionCount
+    - [x] getUncle
+    - [x] getTransaction
+    - [x] getTransactionFromBlock
+    - [x] getTransactionReceipt
+    - [x] getTransactionCount
+    - [x] sendTransaction
+    - [x] sendSignedTransaction
+    - [ ] ~~sign~~
+    - [ ] ~~signTransaction~~
+    - [x] call
+    - [x] estimateGas
     - [ ] ~~getWork~~
     - [ ] ~~submitWork~~
         - Anyone need these? Are they still supported?
@@ -67,30 +67,29 @@ API Reference
     - [ ] subscribe(“syncing”)
     - [ ] subscribe(“logs”)
 - [ ] web3.eth.Contract
-    - [ ] options
-    - [ ] options.address
-    - [ ] options.jsonInterface
-    - [ ] clone
+    - [ ] ~~options~~
+    - [ ] ~~options.address~~
+    - [ ] ~~options.jsonInterface~~
+    - [ ] ~~clone~~
     - [ ] deploy
-    - [ ] methods
-    - [ ] methods.myMethod.call
-    - [ ] methods.myMethod.send
-    - [ ] methods.myMethod.estimateGas
-    - [ ] methods.myMethod.encodeABI
+    - [x] methods.myMethod.call
+    - [x] methods.myMethod.send
+    - [x] methods.myMethod.estimateGas
+    - [x] methods.myMethod.encodeABI
     - [ ] once
     - [ ] events
     - [ ] events.allEvents
     - [ ] getPastEvents
 - [ ] web3.eth.accounts
-    - [ ] create
+    - [x] create
     - [ ] privateKeyToAccount
-    - [ ] signTransaction
-    - [ ] recoverTransaction
-    - [ ] hashMessage
-    - [ ] sign
-    - [ ] recover
-    - [ ] encrypt
-    - [ ] decrypt
+    - [x] signTransaction
+    - [x] recoverTransaction
+    - [x] hashMessage
+    - [x] sign
+    - [x] recover
+    - [x] encrypt
+    - [x] decrypt
     - [ ] wallet
     - [ ] wallet.create
     - [ ] wallet.add
@@ -134,9 +133,9 @@ API Reference
     - [ ] decodeParameters
     - [ ] decodeLog
 - [ ] web3.eth.net
-    - [ ] getId
-    - [ ] isListening
-    - [ ] getPeerCount
+    - [x] getId
+    - [x] isListening
+    - [x] getPeerCount
 - [ ] web3.*.net
     - [ ] getId
     - [ ] isListening
