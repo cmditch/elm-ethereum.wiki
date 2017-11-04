@@ -14,12 +14,12 @@ API Reference
     - [ ] ~~extend~~
         - extend should be handled in JS land with ports, or by forking this library and adding your own custom `Web3` functions to interact with your extension. Let me know if you disagree, I'm curious to hear other's thoughts.
 
-- [ ] web3.eth
-    - [ ] subscribe
-    - [ ] Contract
+- [x] web3.eth
+    - [x] subscribe
+    - [x] Contract
     - [ ] Iban
     - [ ] personal
-    - [ ] accounts
+    - [x] accounts
     - [ ] abi
     - [ ] net
     - [ ] ~~setProvider~~
@@ -59,30 +59,30 @@ API Reference
     - [ ] ~~getWork~~
     - [ ] ~~submitWork~~
         - Anyone need these? Are they still supported?
-- [ ] web3.eth.subscribe
-    - [ ] subscribe
-    - [ ] clearSubscriptions
-    - [ ] subscribe(“pendingTransactions”)
-    - [ ] subscribe(“newBlockHeaders”)
-    - [ ] subscribe(“syncing”)
-    - [ ] subscribe(“logs”)
-- [ ] web3.eth.Contract
+- [x] web3.eth.subscribe
+    - [x] subscribe
+    - [x] clearSubscriptions
+    - [x] subscribe(“pendingTransactions”)
+    - [x] subscribe(“newBlockHeaders”)
+    - [x] subscribe(“syncing”)
+    - [x] subscribe(“logs”)
+- [x] web3.eth.Contract
     - [ ] ~~options~~
     - [ ] ~~options.address~~
     - [ ] ~~options.jsonInterface~~
     - [ ] ~~clone~~
-    - [ ] deploy
+    - [x] deploy
     - [x] methods.myMethod.call
     - [x] methods.myMethod.send
     - [x] methods.myMethod.estimateGas
     - [x] methods.myMethod.encodeABI
-    - [ ] once
-    - [ ] events
+    - [x] once
+    - [x] events
     - [ ] events.allEvents
     - [ ] getPastEvents
-- [ ] web3.eth.accounts
+- [x] web3.eth.accounts
     - [x] create
-    - [ ] privateKeyToAccount
+    - [x] privateKeyToAccount
     - [x] signTransaction
     - [x] recoverTransaction
     - [x] hashMessage
@@ -90,15 +90,15 @@ API Reference
     - [x] recover
     - [x] encrypt
     - [x] decrypt
-    - [ ] wallet
-    - [ ] wallet.create
-    - [ ] wallet.add
-    - [ ] wallet.remove
-    - [ ] wallet.clear
-    - [ ] wallet.encrypt
-    - [ ] wallet.decrypt
-    - [ ] wallet.save
-    - [ ] wallet.load
+    - [x] wallet
+    - [x] wallet.create
+    - [x] wallet.add
+    - [x] wallet.remove
+    - [x] wallet.clear
+    - [x] wallet.encrypt
+    - [x] wallet.decrypt
+    - [x] wallet.save
+    - [x] wallet.load
 - [ ] web3.eth.personal
     - [ ] ~~setProvider~~
     - [ ] ~~providers~~
@@ -132,7 +132,7 @@ API Reference
     - [ ] decodeParameter
     - [ ] decodeParameters
     - [ ] decodeLog
-- [ ] web3.eth.net
+- [x] web3.eth.net
     - [x] getId
     - [x] isListening
     - [x] getPeerCount
